@@ -6,7 +6,9 @@ import dev.puppu.springboot_course.dto.toResponse
 import dev.puppu.springboot_course.model.Note
 import dev.puppu.springboot_course.repository.NoteRepository
 import org.bson.types.ObjectId
+import org.springframework.web.bind.annotation.DeleteMapping
 import org.springframework.web.bind.annotation.GetMapping
+import org.springframework.web.bind.annotation.PathVariable
 import org.springframework.web.bind.annotation.PostMapping
 import org.springframework.web.bind.annotation.RequestBody
 import org.springframework.web.bind.annotation.RequestMapping
@@ -16,6 +18,7 @@ import java.time.Instant
 
 // POST http://localhost:8080/notes
 // GET http://localhost:8080/notes?ownerId=123
+// DELETE http://localhost:8080/notes/123
 
 @RestController
 @RequestMapping("/notes")
@@ -41,5 +44,10 @@ class NoteController(private val noteRepository: NoteRepository) {
         return noteRepository.findByOwnerId(ObjectId(ownerId)).map {
             it.toResponse()
         }
+    }
+
+    @DeleteMapping("/{id}")
+    fun deleteById(@PathVariable id: String) {
+        noteRepository.deleteById(ObjectId(id))
     }
 }
