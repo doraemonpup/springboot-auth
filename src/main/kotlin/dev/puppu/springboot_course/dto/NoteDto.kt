@@ -1,10 +1,12 @@
 package dev.puppu.springboot_course.dto
 
 import dev.puppu.springboot_course.model.Note
+import jakarta.validation.constraints.NotBlank
 import java.time.Instant
 
 data class NoteRequest(
     val id: String?,
+    @NotBlank(message = "Title can't be blank.")
     val title: String,
     val content: String,
     val color: Long
