@@ -5,6 +5,7 @@ import dev.puppu.springboot_course.dto.NoteResponse
 import dev.puppu.springboot_course.dto.toResponse
 import dev.puppu.springboot_course.model.Note
 import dev.puppu.springboot_course.repository.NoteRepository
+import jakarta.validation.Valid
 import org.bson.types.ObjectId
 import org.springframework.security.core.context.SecurityContextHolder
 import org.springframework.web.bind.annotation.DeleteMapping
@@ -24,7 +25,7 @@ import java.time.Instant
 @RequestMapping("/notes")
 class NoteController(private val noteRepository: NoteRepository) {
     @PostMapping
-    fun save(@RequestBody body: NoteRequest): NoteResponse {
+    fun save(@Valid @RequestBody body: NoteRequest): NoteResponse {
         val ownerId = SecurityContextHolder.getContext().authentication.principal as String
         val note = noteRepository.save(
             Note(

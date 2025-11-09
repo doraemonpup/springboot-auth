@@ -6,7 +6,7 @@ import java.time.Instant
 
 data class NoteRequest(
     val id: String?,
-    @NotBlank(message = "Title can't be blank.")
+    @field:NotBlank(message = "Title can't be blank.")
     val title: String,
     val content: String,
     val color: Long
