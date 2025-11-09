@@ -6,6 +6,7 @@ import dev.puppu.springboot_course.model.User
 import dev.puppu.springboot_course.repository.RefreshTokenRepository
 import dev.puppu.springboot_course.repository.UserRepository
 import org.bson.types.ObjectId
+import org.springframework.http.HttpStatus
 import org.springframework.http.HttpStatusCode
 import org.springframework.security.authentication.BadCredentialsException
 import org.springframework.stereotype.Service
@@ -23,6 +24,13 @@ class AuthService(
     private val refreshTokenRepository: RefreshTokenRepository
 ) {
     fun register(email: String, password: String): User {
+        val user = userRepository.findByEmail(email.trim())
+        if (user != null) {
+            throw ResponseStatusException(
+                HttpStatus.CONFLICT,
+                "A user with that email already exists."
+            )
+        }
         return userRepository.save(
             User(
                 email = email,
