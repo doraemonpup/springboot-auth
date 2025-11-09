@@ -6,6 +6,7 @@ import dev.puppu.springboot_course.dto.toResponse
 import dev.puppu.springboot_course.model.Note
 import dev.puppu.springboot_course.repository.NoteRepository
 import org.bson.types.ObjectId
+import org.springframework.security.core.context.SecurityContextHolder
 import org.springframework.web.bind.annotation.DeleteMapping
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.PathVariable
@@ -40,7 +41,8 @@ class NoteController(private val noteRepository: NoteRepository) {
     }
 
     @GetMapping
-    fun findByOwnerId(@RequestParam(required = true) ownerId: String): List<NoteResponse> {
+    fun findByOwnerId(): List<NoteResponse> {
+        val ownerId = SecurityContextHolder.getContext().authentication.principal as String
         return noteRepository.findByOwnerId(ObjectId(ownerId)).map {
             it.toResponse()
         }
