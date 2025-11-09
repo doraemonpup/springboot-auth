@@ -1,9 +1,9 @@
-package dev.puppu.springboot_course.controller
+package dev.puppu.springboot_auth.controller
 
-import dev.puppu.springboot_course.dto.AuthRequest
-import dev.puppu.springboot_course.dto.RefreshRequest
-import dev.puppu.springboot_course.dto.TokenPair
-import dev.puppu.springboot_course.security.AuthService
+import dev.puppu.springboot_auth.dto.AuthRequest
+import dev.puppu.springboot_auth.dto.RefreshRequest
+import dev.puppu.springboot_auth.dto.TokenPair
+import dev.puppu.springboot_auth.security.AuthService
 import jakarta.validation.Valid
 import org.springframework.web.bind.annotation.PostMapping
 import org.springframework.web.bind.annotation.RequestBody

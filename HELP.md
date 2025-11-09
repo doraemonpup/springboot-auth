@@ -1,7 +1,7 @@
 # Read Me First
 The following was discovered as part of building this project:
 
-* The original package name 'dev.puppu.springboot-course' is invalid and this project uses 'dev.puppu.springboot_course' instead.
+* The original package name 'dev.puppu.springboot-course' is invalid and this project uses 'dev.puppu.springboot_auth' instead.
 
 # Getting Started
 

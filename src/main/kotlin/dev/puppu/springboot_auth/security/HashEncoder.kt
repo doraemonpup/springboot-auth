@@ -1,4 +1,4 @@
-package dev.puppu.springboot_course.security
+package dev.puppu.springboot_auth.security
 
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder
 import org.springframework.stereotype.Component

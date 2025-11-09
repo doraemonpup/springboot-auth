@@ -1,10 +1,10 @@
-package dev.puppu.springboot_course.security
+package dev.puppu.springboot_auth.security
 
-import dev.puppu.springboot_course.dto.TokenPair
-import dev.puppu.springboot_course.model.RefreshToken
-import dev.puppu.springboot_course.model.User
-import dev.puppu.springboot_course.repository.RefreshTokenRepository
-import dev.puppu.springboot_course.repository.UserRepository
+import dev.puppu.springboot_auth.dto.TokenPair
+import dev.puppu.springboot_auth.model.RefreshToken
+import dev.puppu.springboot_auth.model.User
+import dev.puppu.springboot_auth.repository.RefreshTokenRepository
+import dev.puppu.springboot_auth.repository.UserRepository
 import org.bson.types.ObjectId
 import org.springframework.http.HttpStatus
 import org.springframework.http.HttpStatusCode

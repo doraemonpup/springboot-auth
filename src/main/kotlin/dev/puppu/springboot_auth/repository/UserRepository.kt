@@ -1,6 +1,6 @@
-package dev.puppu.springboot_course.repository
+package dev.puppu.springboot_auth.repository
 
-import dev.puppu.springboot_course.model.User
+import dev.puppu.springboot_auth.model.User
 import org.bson.types.ObjectId
 import org.springframework.data.mongodb.repository.MongoRepository
 

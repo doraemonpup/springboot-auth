@@ -1,4 +1,4 @@
-package dev.puppu.springboot_course.model
+package dev.puppu.springboot_auth.model
 
 import org.bson.types.ObjectId
 import org.springframework.data.mongodb.core.index.Indexed

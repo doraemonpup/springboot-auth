@@ -1,4 +1,4 @@
-package dev.puppu.springboot_course.security
+package dev.puppu.springboot_auth.security
 
 import io.jsonwebtoken.Claims
 import io.jsonwebtoken.Jwts

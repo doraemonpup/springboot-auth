@@ -1,4 +1,4 @@
-package dev.puppu.springboot_course
+package dev.puppu.springboot_auth
 
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.MethodArgumentNotValidException

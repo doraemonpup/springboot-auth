@@ -1,10 +1,10 @@
-package dev.puppu.springboot_course.controller
+package dev.puppu.springboot_auth.controller
 
-import dev.puppu.springboot_course.dto.NoteRequest
-import dev.puppu.springboot_course.dto.NoteResponse
-import dev.puppu.springboot_course.dto.toResponse
-import dev.puppu.springboot_course.model.Note
-import dev.puppu.springboot_course.repository.NoteRepository
+import dev.puppu.springboot_auth.dto.NoteRequest
+import dev.puppu.springboot_auth.dto.NoteResponse
+import dev.puppu.springboot_auth.dto.toResponse
+import dev.puppu.springboot_auth.model.Note
+import dev.puppu.springboot_auth.repository.NoteRepository
 import jakarta.validation.Valid
 import org.bson.types.ObjectId
 import org.springframework.security.core.context.SecurityContextHolder

@@ -1,1 +1,1 @@
-rootProject.name = "springboot-course"
+rootProject.name = "springboot-auth"

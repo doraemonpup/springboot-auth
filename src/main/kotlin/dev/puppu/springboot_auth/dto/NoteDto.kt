@@ -1,6 +1,6 @@
-package dev.puppu.springboot_course.dto
+package dev.puppu.springboot_auth.dto
 
-import dev.puppu.springboot_course.model.Note
+import dev.puppu.springboot_auth.model.Note
 import jakarta.validation.constraints.NotBlank
 import java.time.Instant
 

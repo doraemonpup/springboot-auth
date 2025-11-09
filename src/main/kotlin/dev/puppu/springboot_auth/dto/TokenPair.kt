@@ -1,4 +1,4 @@
-package dev.puppu.springboot_course.dto
+package dev.puppu.springboot_auth.dto
 
 data class TokenPair(
     val accessToken: String,
